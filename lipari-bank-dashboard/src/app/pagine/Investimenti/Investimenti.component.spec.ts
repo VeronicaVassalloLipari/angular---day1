@@ -1,0 +1,23 @@
+import { ComponentFixture, TestBed } from '@angular/core/testing';
+
+import { InvestimentiComponent } from './Investimenti.component';
+
+describe('InvestimentiComponent', () => {
+  let component: InvestimentiComponent;
+  let fixture: ComponentFixture<InvestimentiComponent>;
+
+  beforeEach(async () => {
+    await TestBed.configureTestingModule({
+      imports: [InvestimentiComponent]
+    })
+    .compileComponents();
+
+    fixture = TestBed.createComponent(InvestimentiComponent);
+    component = fixture.componentInstance;
+    fixture.detectChanges();
+  });
+
+  it('should create', () => {
+    expect(component).toBeTruthy();
+  });
+});
